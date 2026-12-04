@@ -1,7 +1,3 @@
-//
-// Created by Milk on 4/10/21.
-//
-
 #ifndef VIRTUALM_IO_H
 #define VIRTUALM_IO_H
 
@@ -33,6 +29,5 @@ public:
 
     static const char *redirectPath(const char *__path);
 };
-
 
 #endif //VIRTUALM_IO_H

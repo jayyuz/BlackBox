@@ -22,11 +22,6 @@ import top.niunaijun.blackboxa.util.inflate
 import top.niunaijun.blackboxa.util.toast
 import top.niunaijun.blackboxa.view.base.BaseActivity
 
-/**
- *
- * @Author: BlackBoxing
- * @CreateDate: 2022/3/14
- */
 class FakeManagerActivity : BaseActivity() {
     val TAG: String = "FakeManagerActivity"
 
@@ -38,7 +33,6 @@ class FakeManagerActivity : BaseActivity() {
     private lateinit var viewModel: FakeLocationViewModel
 
     private var appList: List<FakeLocationBean> = ArrayList()
-
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -60,7 +54,6 @@ class FakeManagerActivity : BaseActivity() {
             }
 
         viewBinding.recyclerView.layoutManager = LinearLayoutManager(this)
-
 
         initSearchView()
         initViewModel()
@@ -145,7 +138,6 @@ class FakeManagerActivity : BaseActivity() {
             }
         }
 
-
     private fun filterApp(newText: String) {
         val newList = this.appList.filter {
             it.name.contains(newText, true) or it.packageName.contains(newText, true)
@@ -163,7 +155,6 @@ class FakeManagerActivity : BaseActivity() {
         finish()
     }
 
-
     override fun onBackPressed() {
         if (viewBinding.searchView.isSearchOpen) {
             viewBinding.searchView.closeSearch()
@@ -178,7 +169,6 @@ class FakeManagerActivity : BaseActivity() {
         viewBinding.searchView.setMenuItem(item)
         return true
     }
-
 
     companion object {
         fun start(context: Context) {

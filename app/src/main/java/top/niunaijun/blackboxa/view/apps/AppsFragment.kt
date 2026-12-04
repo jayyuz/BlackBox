@@ -29,13 +29,6 @@ import top.niunaijun.blackboxa.view.main.MainActivity
 import java.util.*
 import kotlin.math.abs
 
-
-/**
- *
- * @Description:
- * @Author: wukaicheng
- * @CreateDate: 2021/4/29 22:21
- */
 class AppsFragment : Fragment() {
 
     var userID: Int = 0
@@ -47,7 +40,6 @@ class AppsFragment : Fragment() {
     private val viewBinding: FragmentAppsBinding by inflate()
 
     private var popupMenu: PopupMenu? = null
-
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -82,7 +74,6 @@ class AppsFragment : Fragment() {
             showLoading()
             viewModel.launchApk(data.packageName, userID)
         }
-
 
         interceptTouch()
         setOnLongClick()
@@ -302,12 +293,10 @@ class AppsFragment : Fragment() {
         }
     }
 
-
     fun installApk(source: String) {
         showLoading()
         viewModel.install(source, userID)
     }
-
 
     private fun scanUser() {
         (requireActivity() as MainActivity).scanUser()
@@ -319,13 +308,11 @@ class AppsFragment : Fragment() {
         }
     }
 
-
     private fun hideLoading() {
         if(requireActivity() is LoadingActivity){
             (requireActivity() as LoadingActivity).hideLoading()
         }
     }
-
 
     companion object{
         fun newInstance(userID:Int): AppsFragment {
@@ -335,7 +322,5 @@ class AppsFragment : Fragment() {
             return fragment
         }
     }
-
-
 
 }

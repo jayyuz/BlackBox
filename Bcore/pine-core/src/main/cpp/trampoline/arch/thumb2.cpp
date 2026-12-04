@@ -1,7 +1,3 @@
-//
-// Created by canyie on 2020/3/23.
-//
-
 #include "thumb2.h"
 #include "../extras.h"
 #include "../../utils/memory.h"

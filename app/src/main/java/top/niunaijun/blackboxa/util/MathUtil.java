@@ -55,7 +55,6 @@ public class MathUtil {
         return radian;
     }
 
-
     /**
      * angle to radian
      *

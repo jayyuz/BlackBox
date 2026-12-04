@@ -1,7 +1,3 @@
-//
-// Created by Milk on 3/8/21.
-//
-
 #include <jni.h>
 #include "JniHook.h"
 #include "Log.h"

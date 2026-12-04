@@ -20,11 +20,9 @@ import androidx.annotation.NonNull;
 
 import top.niunaijun.blackboxa.util.MathUtil;
 
-
 /**
  * A custom view for game or others.
  * <p/>
- * Author: GcsSloop
  * Created Date: 16/5/24
  * Copyright (C) 2016 GcsSloop.
  * GitHub: https://github.com/GcsSloop
@@ -63,7 +61,6 @@ public class RockerView extends SurfaceView implements Runnable, SurfaceHolder.C
      */
     private Point mRockerPosition;
 
-
     private int mAreaRadius = -1;
     private int mRockerRadius = -1;
 
@@ -74,14 +71,12 @@ public class RockerView extends SurfaceView implements Runnable, SurfaceHolder.C
 
     private boolean canMove = true;
 
-
     private RockerListener mListener;
     public static final int EVENT_ACTION = 1;
     public static final int EVENT_CLOCK = 2;
 
     private int mRefreshCycle = DEFAULT_REFRESH_CYCLE;
     private int mCallbackCycle = DEFAULT_CALLBACK_CYCLE;
-
 
     /*Life Cycle***********************************************************************************/
 
@@ -156,7 +151,6 @@ public class RockerView extends SurfaceView implements Runnable, SurfaceHolder.C
         } else {
             measureWidth = widthsize;
         }
-
 
         if (heightmode == MeasureSpec.AT_MOST || heightmode == MeasureSpec.UNSPECIFIED || heightsize < 0) {
             measureHeight = defalutHeight;
@@ -274,7 +268,6 @@ public class RockerView extends SurfaceView implements Runnable, SurfaceHolder.C
         }
         return true;
     }
-
 
     /*Thread - draw view***************************************************************************/
 

@@ -13,8 +13,6 @@ import androidx.core.view.updatePadding
 /**
  *
  * @Description:BaseActivity
- * @Author: wukaicheng
- * @CreateDate: 2021/5/4 15:58
  */
 open class BaseActivity : AppCompatActivity() {
 

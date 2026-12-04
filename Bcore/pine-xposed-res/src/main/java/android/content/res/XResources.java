@@ -1265,7 +1265,6 @@ public class XResources extends XResourcesSuperClass {
 		return origAttrId;
 	}
 
-
 	// =======================================================
 	//   DrawableLoader class
 	// =======================================================
@@ -1308,7 +1307,6 @@ public class XResources extends XResourcesSuperClass {
 			return newDrawable(res, id);
 		}
 	}
-
 
 	// =======================================================
 	//   DimensionReplacement class

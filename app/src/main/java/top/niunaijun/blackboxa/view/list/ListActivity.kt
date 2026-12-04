@@ -19,7 +19,6 @@ import top.niunaijun.blackboxa.util.InjectionUtil
 import top.niunaijun.blackboxa.util.inflate
 import top.niunaijun.blackboxa.view.base.BaseActivity
 
-
 class ListActivity : BaseActivity() {
 
     private val viewBinding: ActivityListBinding by inflate()
@@ -42,7 +41,6 @@ class ListActivity : BaseActivity() {
         }
 
         viewBinding.recyclerView.layoutManager = LinearLayoutManager(this)
-
 
         initSearchView()
         initViewModel()
@@ -126,7 +124,6 @@ class ListActivity : BaseActivity() {
         finish()
     }
 
-
     override fun onBackPressed() {
         if (viewBinding.searchView.isSearchOpen) {
             viewBinding.searchView.closeSearch()
@@ -157,7 +154,6 @@ class ListActivity : BaseActivity() {
         viewModel.appsLiveData.postValue(null)
         viewModel.appsLiveData.removeObservers(this)
     }
-
 
     companion object{
         fun start(context: Context,onlyShowXp:Boolean){

@@ -22,14 +22,6 @@ import top.niunaijun.blackbox.utils.CloseUtils;
 import top.niunaijun.blackbox.utils.FileUtils;
 import top.niunaijun.blackbox.utils.compat.XposedParserCompat;
 
-/**
- * Created by Milk on 5/2/21.
- * * ∧＿∧
- * (`･ω･∥
- * 丶　つ０
- * しーＪ
- * 此处无Bug
- */
 public class BXposedManagerService extends IBXposedManagerService.Stub implements ISystemService, PackageMonitor {
     private static final BXposedManagerService sService = new BXposedManagerService();
 

@@ -12,9 +12,6 @@ import top.niunaijun.blackbox.app.BActivityThread;
 import top.niunaijun.blackbox.core.system.ServiceManager;
 import top.niunaijun.blackbox.core.system.accounts.IBAccountManagerService;
 
-/**
- * Created by BlackBox on 2022/3/3.
- */
 public class BAccountManager extends BlackManager<IBAccountManagerService> {
     private static final BAccountManager sBAccountManager = new BAccountManager();
 
@@ -35,7 +32,6 @@ public class BAccountManager extends BlackManager<IBAccountManagerService> {
         }
         return null;
     }
-
 
     public String getUserData(Account account, String key) {
         try {
@@ -160,7 +156,6 @@ public class BAccountManager extends BlackManager<IBAccountManagerService> {
             e.printStackTrace();
         }
     }
-
 
     public void setPassword(Account account, String password) {
         try {

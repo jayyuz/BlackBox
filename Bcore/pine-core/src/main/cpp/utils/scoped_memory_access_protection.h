@@ -1,7 +1,3 @@
-//
-// Created by canyie on 2020/5/26.
-//
-
 #ifndef PINE_SCOPED_MEMORY_ACCESS_PROTECTION_H
 #define PINE_SCOPED_MEMORY_ACCESS_PROTECTION_H
 

@@ -1,7 +1,3 @@
-//
-// Created by canyie on 2020/3/31.
-//
-
 #include "thread.h"
 
 using namespace pine::art;

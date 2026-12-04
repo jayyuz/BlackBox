@@ -1,6 +1,5 @@
 package top.niunaijun.blackbox.core.system.pm.installer;
 
-
 import java.io.File;
 import java.io.IOException;
 
@@ -11,12 +10,6 @@ import top.niunaijun.blackbox.utils.FileUtils;
 import top.niunaijun.blackbox.utils.NativeUtils;
 
 /**
- * Created by Milk on 4/24/21.
- * * ∧＿∧
- * (`･ω･∥
- * 丶　つ０
- * しーＪ
- * 此处无Bug
  * 拷贝文件相关
  */
 public class CopyExecutor implements Executor {

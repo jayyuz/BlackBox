@@ -1,7 +1,3 @@
-//
-// Created by canyie on 2021/5/1.
-//
-
 #ifndef PINE_GC_DEFS_H
 #define PINE_GC_DEFS_H
 

@@ -1,7 +1,3 @@
-//
-// Created by canyie on 2020/2/9.
-//
-
 #ifndef PINE_LOG_H
 #define PINE_LOG_H
 
@@ -33,6 +29,5 @@ do { \
 } while(false)
 
 #define CHECK_EQ(a, b, ...) CHECK((a) == (b), __VA_ARGS__)
-
 
 #endif //PINE_LOG_H

@@ -1,11 +1,3 @@
-//
-// Created by Milk on 2021/5/5.
-//
-
-//
-// Created by Milk on 5/5/21.
-//
-
 #include <cstring>
 #include "VMClassLoaderHook.h"
 #import "JniHook/JniHook.h"

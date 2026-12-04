@@ -3,9 +3,6 @@ package top.canyie.pine.entry;
 import top.canyie.pine.Pine;
 import top.canyie.pine.utils.Primitives;
 
-/**
- * @author canyie
- */
 public final class X86Entry {
     private static final int[] EMPTY_INT_ARRAY = new int[0];
     private X86Entry() {

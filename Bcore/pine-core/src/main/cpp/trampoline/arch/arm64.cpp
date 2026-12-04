@@ -1,7 +1,3 @@
-//
-// Created by canyie on 2020/4/7.
-//
-
 #include "arm64.h"
 
 using namespace pine;

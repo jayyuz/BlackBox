@@ -10,9 +10,6 @@ import java.util.Arrays;
 
 import top.canyie.pine.PineConfig;
 
-/**
- * @author canyie
- */
 public final class ReflectionHelper {
     private static Field override;
 

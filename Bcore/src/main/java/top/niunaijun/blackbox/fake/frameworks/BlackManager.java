@@ -8,9 +8,6 @@ import java.lang.reflect.ParameterizedType;
 import top.niunaijun.blackbox.BlackBoxCore;
 import top.niunaijun.blackbox.utils.Reflector;
 
-/**
- * Created by BlackBox on 2022/3/23.
- */
 public abstract class BlackManager<Service extends IInterface> {
     public static final String TAG = "BlackManager";
 

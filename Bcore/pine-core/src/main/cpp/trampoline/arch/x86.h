@@ -1,7 +1,3 @@
-//
-// Created by canyie on 2020/8/27.
-//
-
 #ifndef PINE_X86_H
 #define PINE_X86_H
 

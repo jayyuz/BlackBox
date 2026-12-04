@@ -1,7 +1,3 @@
-//
-// Created by Milk on 3/8/21.
-//
-
 #ifndef VIRTUAL_APP_JNIHOOK_H
 #define VIRTUAL_APP_JNIHOOK_H
 

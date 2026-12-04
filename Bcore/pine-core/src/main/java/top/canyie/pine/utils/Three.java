@@ -2,9 +2,6 @@ package top.canyie.pine.utils;
 
 import java.util.Objects;
 
-/**
- * @author canyie
- */
 public final class Three<A, B, C> {
     public A a;
     public B b;

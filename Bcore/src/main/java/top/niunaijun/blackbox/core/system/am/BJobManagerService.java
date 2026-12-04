@@ -23,14 +23,6 @@ import top.niunaijun.blackbox.entity.JobRecord;
 import top.niunaijun.blackbox.proxy.ProxyManifest;
 import top.niunaijun.blackbox.utils.Slog;
 
-/**
- * Created by Milk on 4/2/21.
- * * ∧＿∧
- * (`･ω･∥
- * 丶　つ０
- * しーＪ
- * 此处无Bug
- */
 public class BJobManagerService extends IBJobManagerService.Stub implements ISystemService {
     private static final String TAG = "BJobManagerService";
     private static final BJobManagerService sService = new BJobManagerService();

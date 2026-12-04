@@ -1,7 +1,3 @@
-//
-// Created by canyie on 2020/2/9.
-//
-
 #include <jni.h>
 #include "art_method.h"
 #include "../jni_bridge.h"

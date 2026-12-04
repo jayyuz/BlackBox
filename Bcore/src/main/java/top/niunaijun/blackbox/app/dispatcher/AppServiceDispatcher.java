@@ -19,15 +19,6 @@ import top.niunaijun.blackbox.utils.Slog;
 
 import static android.app.Service.START_NOT_STICKY;
 
-
-/**
- * Created by Milk on 4/1/21.
- * * ∧＿∧
- * (`･ω･∥
- * 丶　つ０
- * しーＪ
- * 此处无Bug
- */
 public class AppServiceDispatcher {
     public static final String TAG = "AppServiceDispatcher";
 

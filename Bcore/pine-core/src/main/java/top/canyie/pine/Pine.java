@@ -21,7 +21,6 @@ import top.canyie.pine.callback.MethodHook;
 
 /**
  * The bridge class provides main APIs for you.
- * @author canyie
  */
 @SuppressWarnings("WeakerAccess")
 public final class Pine {

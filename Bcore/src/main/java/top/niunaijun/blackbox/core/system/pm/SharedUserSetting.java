@@ -40,7 +40,6 @@ public final class SharedUserSetting implements Parcelable {
     // that all apps within the sharedUser run in the same selinux context.
     int seInfoTargetSdkVersion;
 
-
     SharedUserSetting(String _name) {
         name = _name;
     }

@@ -1,7 +1,3 @@
-//
-// Created by canyie on 2020/3/19.
-//
-
 #include "trampoline_installer.h"
 #include "extras.h"
 #include "../pine_config.h"

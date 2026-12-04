@@ -29,14 +29,6 @@ import top.niunaijun.blackbox.utils.FileUtils;
 import static top.niunaijun.blackbox.core.env.BEnvironment.EMPTY_JAR;
 import static top.niunaijun.blackbox.core.env.BEnvironment.JUNIT_JAR;
 
-/**
- * Created by Milk on 4/22/21.
- * * ∧＿∧
- * (`･ω･∥
- * 丶　つ０
- * しーＪ
- * 此处无Bug
- */
 public class BlackBoxSystem {
     private static BlackBoxSystem sBlackBoxSystem;
     private final List<ISystemService> mServices = new ArrayList<>();

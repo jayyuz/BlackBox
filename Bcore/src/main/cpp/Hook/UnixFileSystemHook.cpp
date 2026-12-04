@@ -1,7 +1,3 @@
-//
-// Created by Milk on 4/9/21.
-//
-
 #include <IO.h>
 #include "UnixFileSystemHook.h"
 #import "JniHook/JniHook.h"

@@ -1,7 +1,3 @@
-//
-// Created by canyie on 2020/3/11.
-//
-
 #ifndef PINE_LOCK_H
 #define PINE_LOCK_H
 

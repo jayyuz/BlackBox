@@ -6,9 +6,6 @@ import android.os.IInterface;
 import top.niunaijun.blackreflection.annotation.BClassName;
 import top.niunaijun.blackreflection.annotation.BStaticMethod;
 
-/**
- * Created by BlackBox on 2022/3/19.
- */
 @BClassName("android.os.IVibratorManagerService")
 public interface IVibratorManagerService {
 

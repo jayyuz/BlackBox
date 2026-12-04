@@ -1,6 +1,5 @@
 package top.niunaijun.blackbox.utils.compat;
 
-
 import android.app.Activity;
 import android.app.ActivityManager;
 import android.app.WallpaperManager;
@@ -19,14 +18,6 @@ import black.com.android.internal.BRRstyleable;
 import top.niunaijun.blackbox.app.BActivityThread;
 import top.niunaijun.blackbox.utils.DrawableUtils;
 
-/**
- * Created by Milk on 3/31/21.
- * * ∧＿∧
- * (`･ω･∥
- * 丶　つ０
- * しーＪ
- * 此处无Bug
- */
 public class ActivityCompat {
 
     public static void fix(Activity activity) {

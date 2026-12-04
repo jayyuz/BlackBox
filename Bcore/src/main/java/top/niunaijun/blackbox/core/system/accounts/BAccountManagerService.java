@@ -70,9 +70,6 @@ import top.niunaijun.blackbox.utils.FileUtils;
 import top.niunaijun.blackbox.utils.Slog;
 import top.niunaijun.blackbox.utils.compat.AccountManagerCompat;
 
-/**
- * Created by BlackBox on 2022/3/3.
- */
 @SuppressLint("InlinedApi")
 public class BAccountManagerService extends IBAccountManagerService.Stub implements ISystemService , PackageMonitor {
     private static final String TAG = "AccountManagerService";
@@ -1832,7 +1829,6 @@ public class BAccountManagerService extends IBAccountManagerService.Stub impleme
             }
         }
     }
-
 
     private boolean updateLastAuthenticatedTime(BUserAccounts userAccounts, Account account) {
         userAccounts.updateLastAuthenticatedTime(account);

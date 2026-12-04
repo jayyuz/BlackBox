@@ -28,9 +28,6 @@ import top.niunaijun.blackbox.core.system.ISystemService;
 import top.niunaijun.blackbox.core.system.ProcessRecord;
 import top.niunaijun.blackbox.utils.compat.BuildCompat;
 
-/**
- * Created by BlackBox on 2022/3/15.
- */
 public class BNotificationManagerService extends IBNotificationManagerService.Stub implements ISystemService {
     private final static BNotificationManagerService sService = new BNotificationManagerService();
     public static final String CHANNEL_BLACK = "@black-";
@@ -50,7 +47,6 @@ public class BNotificationManagerService extends IBNotificationManagerService.St
     public void systemReady() {
         mNotificationChannelManager = NotificationChannelManager.get();
     }
-
 
     private NotificationRecord getNotificationRecord(String packageName, int userId) {
         String key = packageName + "-" + userId;

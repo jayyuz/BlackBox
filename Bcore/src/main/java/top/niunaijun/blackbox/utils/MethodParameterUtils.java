@@ -161,7 +161,6 @@ public class MethodParameterUtils {
         return result;
     }
 
-
     public static void getAllInterfaces(Class clazz, HashSet<Class<?>> interfaceCollection) {
         Class<?>[] classes = clazz.getInterfaces();
         if (classes.length != 0) {
@@ -171,6 +170,5 @@ public class MethodParameterUtils {
             getAllInterfaces(clazz.getSuperclass(), interfaceCollection);
         }
     }
-
 
 }

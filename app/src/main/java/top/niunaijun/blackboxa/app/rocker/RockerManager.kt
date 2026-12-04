@@ -15,16 +15,9 @@ import top.niunaijun.blackboxa.widget.EnFloatView
 import kotlin.math.cos
 import kotlin.math.sin
 
-/**
- *
- * @Description:
- * @Author: kotlinMiku
- * @CreateDate: 2022/3/19 19:37
- */
 object RockerManager {
 
     private const val TAG = "RockerManager"
-
 
     private const val Ea = 6378137     //   赤道半径  
 
@@ -43,7 +36,6 @@ object RockerManager {
                 changeLocation(distance, angle, application.packageName,userId)
             }
         }
-
 
         application.registerActivityLifecycleCallbacks(object : BaseActivityLifecycleCallback {
 
@@ -83,7 +75,6 @@ object RockerManager {
         val dx = distance  * sin(angle * Math.PI / 180.0)
         val dy = distance  * cos(angle * Math.PI / 180.0)
 
-
         val ec = Eb + (Ea - Eb) * (90.0 - location.latitude) / 90.0
         val ed = ec * cos(location.latitude * Math.PI / 180)
 
@@ -94,6 +85,5 @@ object RockerManager {
 
         BLocationManager.get().setLocation(userId, packageName, newLocation)
     }
-
 
 }

@@ -12,11 +12,9 @@ public class ShellUtils {
     public static final String COMMAND_EXIT = "exit\n";
     public static final String COMMAND_LINE_END = "\n";
 
-
     private ShellUtils() {
         throw new AssertionError();
     }
-
 
     /**
      * check whether has root permission
@@ -26,7 +24,6 @@ public class ShellUtils {
     public static boolean checkRootPermission() {
         return execCommand("echo root", true, false).result == 0;
     }
-
 
     /**
      * execute shell command, default return result msg
@@ -39,7 +36,6 @@ public class ShellUtils {
     public static CommandResult execCommand(String command, boolean isRoot) {
         return execCommand(new String[]{command}, isRoot, true);
     }
-
 
     /**
      * execute shell commands, default return result msg
@@ -65,7 +61,6 @@ public class ShellUtils {
         return execCommand(commands, isRoot, true);
     }
 
-
     /**
      * execute shell command
      *
@@ -78,7 +73,6 @@ public class ShellUtils {
     public static CommandResult execCommand(String command, boolean isRoot, boolean isNeedResultMsg) {
         return execCommand(new String[]{command}, isRoot, isNeedResultMsg);
     }
-
 
     /**
      * execute shell commands
@@ -157,7 +151,6 @@ public class ShellUtils {
         return new CommandResult(result, successMsg == null ? null : successMsg.toString());
     }
 
-
     /**
      * result of command
      * <ul>
@@ -170,7 +163,6 @@ public class ShellUtils {
      */
     public static class CommandResult {
 
-
         /**
          * result of command
          **/
@@ -180,12 +172,9 @@ public class ShellUtils {
          **/
         public String successMsg;
 
-
-
         public CommandResult(int result) {
             this.result = result;
         }
-
 
         public CommandResult(int result, String successMsg) {
             this.result = result;

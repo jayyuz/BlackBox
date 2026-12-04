@@ -118,7 +118,6 @@ public class BuildCompat {
         return SystemPropertiesCompat.isExist("ro.vivo.os.build.display.id");
     }
 
-
     private static ROMType sRomType;
 
     public static ROMType getROMType() {

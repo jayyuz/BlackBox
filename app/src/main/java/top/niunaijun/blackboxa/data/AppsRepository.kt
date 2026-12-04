@@ -16,14 +16,6 @@ import top.niunaijun.blackboxa.bean.InstalledAppBean
 import top.niunaijun.blackboxa.util.getString
 import java.io.File
 
-
-/**
- *
- * @Description:
- * @Author: wukaicheng
- * @CreateDate: 2021/4/29 23:05
- */
-
 class AppsRepository {
     val TAG: String = "AppsRepository"
     private var mInstalledList = mutableListOf<AppInfo>()
@@ -56,7 +48,6 @@ class AppsRepository {
             this.mInstalledList.addAll(installedList)
         }
 
-
     }
 
     fun getInstalledAppList(
@@ -79,7 +70,6 @@ class AppsRepository {
             }
             appsLiveData.postValue(newInstalledList)
             loadingLiveData.postValue(false)
-
 
         }
 
@@ -110,7 +100,6 @@ class AppsRepository {
 
     }
 
-
     fun getVmInstallList(userId: Int, appsLiveData: MutableLiveData<List<AppInfo>>) {
         val sortListData =
             AppManager.mRemarkSharedPreferences.getString("AppList$userId", "")
@@ -137,7 +126,6 @@ class AppsRepository {
             appInfoList.add(info)
         }
 
-
         appsLiveData.postValue(appInfoList)
     }
 
@@ -150,7 +138,6 @@ class AppsRepository {
 
         return false
     }
-
 
     fun installApk(source: String, userId: Int, resultLiveData: MutableLiveData<String>) {
         val blackBoxCore = BlackBoxCore.get()
@@ -177,12 +164,10 @@ class AppsRepository {
         resultLiveData.postValue(getString(R.string.uninstall_success))
     }
 
-
     fun launchApk(packageName: String, userId: Int, launchLiveData: MutableLiveData<Boolean>) {
         val result = BlackBoxCore.get().launchApk(packageName, userId)
         launchLiveData.postValue(result)
     }
-
 
     fun clearApkData(packageName: String, userID: Int, resultLiveData: MutableLiveData<String>) {
         BlackBoxCore.get().clearPackage(packageName, userID)
@@ -212,7 +197,6 @@ class AppsRepository {
             scanUser()
         }
     }
-
 
     /**
      * 更新排序列表

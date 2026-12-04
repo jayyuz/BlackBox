@@ -12,12 +12,6 @@ import top.niunaijun.blackboxa.util.toast
 import top.niunaijun.blackboxa.view.gms.GmsManagerActivity
 import top.niunaijun.blackboxa.view.xp.XpActivity
 
-/**
- *
- * @Description:
- * @Author: wukaicheng
- * @CreateDate: 2021/5/6 22:13
- */
 class SettingFragment : PreferenceFragmentCompat() {
 
     private lateinit var xpEnable: SwitchPreferenceCompat

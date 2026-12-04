@@ -9,12 +9,6 @@ import top.niunaijun.blackboxa.R
 import top.niunaijun.blackboxa.bean.XpModuleInfo
 import top.niunaijun.blackboxa.util.getString
 
-/**
- *
- * @Description:
- * @Author: wukaicheng
- * @CreateDate: 2021/5/2 20:55
- */
 class XpRepository {
     fun getInstallModules(modulesLiveData: MutableLiveData<List<XpModuleInfo>>) {
         val moduleList = BlackBoxCore.get().installedXPModules

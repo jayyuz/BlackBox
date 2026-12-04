@@ -7,9 +7,6 @@ import top.canyie.pine.PineConfig;
 import top.canyie.pine.utils.Primitives;
 import top.canyie.pine.utils.Three;
 
-/**
- * @author canyie
- */
 public final class Arm32Entry {
     private static final int[] EMPTY_INT_ARRAY = new int[0];
     private static final float[] EMPTY_FLOAT_ARRAY = new float[0];

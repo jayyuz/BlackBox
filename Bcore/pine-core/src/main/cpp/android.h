@@ -1,7 +1,3 @@
-//
-// Created by canyie on 2020/3/15.
-//
-
 #ifndef PINE_ANDROID_H
 #define PINE_ANDROID_H
 

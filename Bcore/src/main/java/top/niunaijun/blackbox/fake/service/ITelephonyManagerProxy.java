@@ -20,14 +20,6 @@ import top.niunaijun.blackbox.fake.hook.MethodHook;
 import top.niunaijun.blackbox.fake.hook.ProxyMethod;
 import top.niunaijun.blackbox.utils.Md5Utils;
 
-/**
- * Created by Milk on 4/2/21.
- * * ∧＿∧
- * (`･ω･∥
- * 丶　つ０
- * しーＪ
- * 此处无Bug
- */
 public class ITelephonyManagerProxy extends BinderInvocationStub {
     public static final String TAG = "ITelephonyManagerProxy";
 
@@ -88,7 +80,6 @@ public class ITelephonyManagerProxy extends BinderInvocationStub {
             return true;
         }
     }
-
 
     @ProxyMethod("getLine1NumberForDisplay")
     public static class getLine1NumberForDisplay extends MethodHook {

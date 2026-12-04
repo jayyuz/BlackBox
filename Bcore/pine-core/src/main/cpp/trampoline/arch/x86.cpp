@@ -1,7 +1,3 @@
-//
-// Created by canyie on 2020/8/28.
-//
-
 #include "x86.h"
 #include "../../utils/memory.h"
 #include "../../utils/scoped_memory_access_protection.h"

@@ -1,7 +1,3 @@
-//
-// Created by Milk on 4/10/21.
-//
-
 #include "IO.h"
 #include "Log.h"
 

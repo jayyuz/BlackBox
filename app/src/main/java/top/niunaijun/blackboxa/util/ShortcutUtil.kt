@@ -18,11 +18,8 @@ import top.niunaijun.blackboxa.view.main.ShortcutActivity
 /**
  *
  * @Description: 桌面快捷方式 工具类
- * @Author: BlackBox
- * @CreateDate: 2022/2/27 22:56
  */
 object ShortcutUtil {
-
 
     /**
      * 创建桌面快捷方式

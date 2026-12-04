@@ -1,6 +1,5 @@
 package top.niunaijun.blackbox.fake.delegate;
 
-
 import android.annotation.TargetApi;
 import android.app.Activity;
 import android.app.Application;
@@ -28,7 +27,6 @@ import top.niunaijun.blackbox.utils.Reflector;
 public class BaseInstrumentationDelegate extends Instrumentation {
 
     protected Instrumentation mBaseInstrumentation;
-
 
     @Override
     public void onCreate(Bundle arguments) {

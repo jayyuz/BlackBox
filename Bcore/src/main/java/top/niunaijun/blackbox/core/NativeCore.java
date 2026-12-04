@@ -1,6 +1,5 @@
 package top.niunaijun.blackbox.core;
 
-
 import android.os.Process;
 
 import androidx.annotation.Keep;
@@ -15,14 +14,6 @@ import top.niunaijun.blackbox.utils.compat.DexFileCompat;
 
 import static top.niunaijun.blackbox.core.env.BEnvironment.EMPTY_JAR;
 
-/**
- * Created by Milk on 4/9/21.
- * * ∧＿∧
- * (`･ω･∥
- * 丶　つ０
- * しーＪ
- * 此处无Bug
- */
 public class NativeCore {
     public static final String TAG = "NativeCore";
 

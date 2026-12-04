@@ -150,7 +150,6 @@ public abstract class BaseService {
         return new FileResult(new ByteArrayInputStream(result.content), result.size, result.mtime);
     }
 
-
     // ----------------------------------------------------------------------------
     /*package*/ BaseService() {}
 

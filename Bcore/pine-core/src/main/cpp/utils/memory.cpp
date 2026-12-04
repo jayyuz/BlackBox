@@ -1,7 +1,3 @@
-//
-// Created by canyie on 2020/3/11.
-//
-
 #include <sys/user.h>
 #include <sys/mman.h>
 #include <sys/prctl.h>

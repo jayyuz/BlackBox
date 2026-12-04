@@ -1,7 +1,3 @@
-//
-// Created by canyie on 2020/3/19.
-//
-
 #include "arm32.h"
 
 using namespace pine;

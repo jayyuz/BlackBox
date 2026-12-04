@@ -1,7 +1,3 @@
-//
-// Created by canyie on 2020/2/9.
-//
-
 #ifndef PINE_SCOPED_LOCAL_REF_H
 #define PINE_SCOPED_LOCAL_REF_H
 
@@ -81,7 +77,6 @@ private:
 
     DISALLOW_COPY_AND_ASSIGN(ScopedLocalRef);
 };
-
 
 class ScopedLocalClassRef : public ScopedLocalRef<jclass> {
 public:

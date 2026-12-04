@@ -311,7 +311,6 @@ public final class XSharedPreferences implements SharedPreferences {
 		throw new UnsupportedOperationException("listeners are not supported in this implementation");
 	}
 
-
 	public static File getXSharedPreferences(String packageName, String prefFileName) {
 		try {
 			Class<?> bEnvironment = XSharedPreferences.class.getClassLoader().loadClass("top.niunaijun.blackbox.core.env.BEnvironment");

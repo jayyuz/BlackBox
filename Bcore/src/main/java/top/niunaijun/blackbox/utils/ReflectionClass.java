@@ -5,9 +5,6 @@ import java.lang.reflect.Field;
 import java.lang.reflect.Method;
 import java.lang.reflect.Modifier;
 
-/**
- * Created by BlackBox on 2022/3/21.
- */
 public class ReflectionClass {
     @SuppressWarnings("rawtypes")
     public static void print(String name) {

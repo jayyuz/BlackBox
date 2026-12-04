@@ -11,8 +11,6 @@ import top.niunaijun.blackboxa.databinding.ItemAppBinding
 /**
  *
  * @Description: 软件显示界面适配器
- * @Author: wukaicheng
- * @CreateDate: 2021/4/29 21:52
  */
 
 class AppsAdapter : RVHolderFactory() {
@@ -20,7 +18,6 @@ class AppsAdapter : RVHolderFactory() {
     override fun createViewHolder(parent: ViewGroup?, viewType: Int, item: Any): RVHolder<out Any> {
         return AppsVH(inflate(R.layout.item_app,parent))
     }
-
 
     class AppsVH(itemView:View):RVHolder<AppInfo>(itemView){
 

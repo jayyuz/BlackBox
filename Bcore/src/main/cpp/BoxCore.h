@@ -1,7 +1,3 @@
-//
-// Created by Milk on 4/9/21.
-//
-
 #ifndef VIRTUALM_VMCORE_H
 #define VIRTUALM_VMCORE_H
 
@@ -18,6 +14,5 @@ public:
     static jobject redirectPathFile(JNIEnv *env, jobject path);
     static jlongArray loadEmptyDex(JNIEnv *env);
 };
-
 
 #endif //VIRTUALM_VMCORE_H

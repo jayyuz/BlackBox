@@ -13,8 +13,6 @@ import top.niunaijun.blackboxa.util.getString
 /**
  *
  * @Description: 软件显示界面适配器
- * @Author: BlackBoxing
- * @CreateDate: 2022/3/14
  */
 
 class FakeLocationAdapter : RVHolderFactory() {

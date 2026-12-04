@@ -8,7 +8,6 @@ import java.util.HashMap;
 
 /**
  * Hidden API Stub of class com.android.internal.util.XmlUtils.
- * @author canyie
  */
 public final class XmlUtils {
     private XmlUtils() {

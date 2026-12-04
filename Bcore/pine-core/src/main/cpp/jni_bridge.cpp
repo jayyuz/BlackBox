@@ -1,7 +1,3 @@
-//
-// Created by canyie on 2020/3/18.
-//
-
 #include "jni_bridge.h"
 #include "utils/macros.h"
 #include "utils/scoped_local_ref.h"

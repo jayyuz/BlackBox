@@ -1,7 +1,3 @@
-//
-// Created by canyie on 2020/3/23.
-//
-
 #ifndef PINE_THUMB2_H
 #define PINE_THUMB2_H
 

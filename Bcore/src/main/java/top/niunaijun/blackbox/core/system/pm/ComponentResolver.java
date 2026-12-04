@@ -14,15 +14,6 @@ import java.util.List;
 
 import top.niunaijun.blackbox.utils.Slog;
 
-
-/**
- * Created by Milk on 4/14/21.
- * * ∧＿∧
- * (`･ω･∥
- * 丶　つ０
- * しーＪ
- * 此处无Bug
- */
 public class ComponentResolver {
     public static final String TAG = "ComponentResolver";
 
@@ -183,7 +174,6 @@ public class ComponentResolver {
         }
     }
 
-
     /**
      * Returns the given activity
      */
@@ -318,7 +308,6 @@ public class ComponentResolver {
         }
     }
 
-
     private static final class ServiceIntentResolver extends IntentResolver<BPackage.ServiceIntentInfo, ResolveInfo> {
 
         @Override
@@ -423,7 +412,6 @@ public class ComponentResolver {
         private final ArrayMap<ComponentName, BPackage.Service> mServices = new ArrayMap<>();
         private int mFlags;
     }
-
 
     private static final class ActivityIntentResolver extends IntentResolver<BPackage.ActivityIntentInfo, ResolveInfo> {
 

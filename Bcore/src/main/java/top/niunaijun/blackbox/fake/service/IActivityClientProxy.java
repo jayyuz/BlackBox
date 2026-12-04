@@ -13,9 +13,6 @@ import top.niunaijun.blackbox.fake.hook.MethodHook;
 import top.niunaijun.blackbox.fake.hook.ProxyMethod;
 import top.niunaijun.blackbox.utils.compat.TaskDescriptionCompat;
 
-/**
- * Created by BlackBox on 2022/2/22.
- */
 public class IActivityClientProxy extends ClassInvocationStub {
     public static final String TAG = "IActivityClientProxy";
     private final Object who;

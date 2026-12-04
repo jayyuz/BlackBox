@@ -22,7 +22,6 @@ public class TrieTree {
             this.word    = word;
         }
 
-
         @Override
         public boolean equals(Object object) {
             if (object instanceof TrieNode) {

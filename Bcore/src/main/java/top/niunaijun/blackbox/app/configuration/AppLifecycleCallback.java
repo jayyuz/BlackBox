@@ -5,14 +5,6 @@ import android.app.Application;
 import android.content.Context;
 import android.os.Bundle;
 
-/**
- * Created by Milk on 5/5/21.
- * * ∧＿∧
- * (`･ω･∥
- * 丶　つ０
- * しーＪ
- * 此处无Bug
- */
 public class AppLifecycleCallback implements Application.ActivityLifecycleCallbacks {
     public static AppLifecycleCallback EMPTY = new AppLifecycleCallback() {
 

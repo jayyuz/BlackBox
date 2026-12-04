@@ -8,12 +8,6 @@ import java.util.HashSet;
 import java.util.Set;
 
 /**
- * Created by Milk on 4/27/21.
- * * ∧＿∧
- * (`･ω･∥
- * 丶　つ０
- * しーＪ
- * 此处无Bug
  *
  * Per-user install state of a virtual package.
  *

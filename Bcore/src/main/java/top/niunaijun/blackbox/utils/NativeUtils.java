@@ -14,15 +14,6 @@ import java.util.Enumeration;
 import java.util.zip.ZipEntry;
 import java.util.zip.ZipFile;
 
-
-/**
- * Created by Milk on 2/24/21.
- * * ∧＿∧
- * (`･ω･∥
- * 丶　つ０
- * しーＪ
- * 此处无Bug
- */
 public class NativeUtils {
     public static final String TAG = "VirtualM";
 
@@ -41,7 +32,6 @@ public class NativeUtils {
             Log.d(TAG, "Done! +" + (System.currentTimeMillis() - startTime) + "ms");
         }
     }
-
 
     private static boolean findAndCopyNativeLib(ZipFile zipfile, String cpuArch, File nativeLibDir) throws Exception {
         Log.d(TAG, "Try to copy plugin's cup arch: " + cpuArch);

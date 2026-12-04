@@ -9,8 +9,6 @@ import top.niunaijun.blackbox.BlackBoxCore
 /**
  *
  * @Description: 快捷方式跳转activity
- * @Author: wukaicheng
- * @CreateDate: 2022/2/11 23:13
  */
 class ShortcutActivity:AppCompatActivity() {
 

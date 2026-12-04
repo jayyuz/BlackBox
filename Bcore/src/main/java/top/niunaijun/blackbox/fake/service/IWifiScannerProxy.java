@@ -8,7 +8,6 @@ import black.android.os.BRServiceManager;
 import top.niunaijun.blackbox.fake.hook.BinderInvocationStub;
 
 /**
- * @author Findger
  * @function
  * @date :2022/4/3 13:05
  **/

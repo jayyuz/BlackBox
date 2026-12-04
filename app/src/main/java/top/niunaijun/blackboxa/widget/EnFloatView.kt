@@ -8,8 +8,6 @@ import top.niunaijun.blackboxa.R
 /**
  *
  * @Description: rocker parent
- * @Author: kotlinMiku
- * @CreateDate: 2022/3/20 16:58
  */
 class EnFloatView(mContext: Context) : FloatingMagnetView(mContext) {
 

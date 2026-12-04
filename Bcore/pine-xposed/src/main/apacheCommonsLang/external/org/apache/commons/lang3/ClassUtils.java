@@ -25,7 +25,6 @@ import java.util.LinkedHashSet;
 import java.util.List;
 import java.util.Map;
 
-
 /**
  * <p>Operates on classes without using reflection.</p>
  *

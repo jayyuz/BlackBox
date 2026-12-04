@@ -4,7 +4,6 @@ import android.os.Build;
 
 /**
  * A class to stores some configures.
- * @author canyie
  */
 @SuppressWarnings("WeakerAccess") public final class PineConfig {
     public static int sdkLevel;

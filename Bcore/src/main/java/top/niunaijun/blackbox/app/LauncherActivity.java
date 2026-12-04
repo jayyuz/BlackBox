@@ -12,9 +12,6 @@ import top.niunaijun.blackbox.BlackBoxCore;
 import top.niunaijun.blackbox.R;
 import top.niunaijun.blackbox.utils.Slog;
 
-/**
- * Created by BlackBox on 2022/2/24.
- */
 public class LauncherActivity extends Activity {
     public static final String TAG = "SplashScreen";
 

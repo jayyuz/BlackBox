@@ -331,7 +331,6 @@ public class ReflectionToStringBuilder extends ToStringBuilder {
         return list.toArray(ArrayUtils.EMPTY_STRING_ARRAY);
     }
 
-
     /**
      * Builds a String for a toString method excluding the given field names.
      *

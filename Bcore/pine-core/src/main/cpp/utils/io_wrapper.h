@@ -1,7 +1,3 @@
-//
-// Created by canyie on 2020/5/21.
-//
-
 #ifndef PINE_IO_WRAPPER_H
 #define PINE_IO_WRAPPER_H
 

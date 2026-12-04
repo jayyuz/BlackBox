@@ -1,7 +1,3 @@
-//
-// Created by Milk on 2021/5/17.
-//
-
 #include <asm/fcntl.h>
 #include <fcntl.h>
 #include <unistd.h>

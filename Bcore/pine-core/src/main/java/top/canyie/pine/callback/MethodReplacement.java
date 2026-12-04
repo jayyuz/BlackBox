@@ -8,7 +8,6 @@ import top.canyie.pine.Pine;
  * Like {@link MethodHook} but replaces the whole method call.
  * Use this will always prevent the original method call and remaining hooks to be invoked expect
  * you manually call them. Make sure you are sure you really want this!
- * @author canyie
  * @see MethodHook
  * @see Pine#hook(java.lang.reflect.Member, MethodHook) 
  */

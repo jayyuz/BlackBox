@@ -1,7 +1,3 @@
-//
-// Created by canyie on 2020/3/19.
-//
-
 #ifndef PINE_ACCESS_FLAGS_H
 #define PINE_ACCESS_FLAGS_H
 

@@ -14,9 +14,6 @@ import top.niunaijun.blackboxa.bean.FakeLocationBean
  * Location config just store the location but mode decides whether turns on it
  * each application has three pattern.Global: use global fake location,
  * self: use own config, close: use real config
- * @Description:
- * @Author: BlackBoxing
- * @CreateDate: 2022/3/12 21:14
  */
 class FakeLocationRepository {
     val TAG: String = "FakeLocationRepository"

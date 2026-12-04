@@ -1,7 +1,3 @@
-//
-// Created by canyie on 2020/3/15.
-//
-
 #include "jit.h"
 #include "../android.h"
 

@@ -1,6 +1,3 @@
-//
-// Created by canyie on 2020/5/26.
-//
 #include "scoped_memory_access_protection.h"
 
 using namespace pine;

@@ -1,7 +1,3 @@
-//
-// Created by canyie on 2020/2/9.
-//
-
 #include <cassert>
 #include "pine_config.h"
 #include "jni_bridge.h"

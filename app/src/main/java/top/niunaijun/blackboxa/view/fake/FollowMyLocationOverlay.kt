@@ -1,6 +1,5 @@
 package top.niunaijun.blackboxa.view.fake
 
-
 import android.app.Activity
 import android.os.Bundle
 import android.view.inputmethod.InputMethodManager
@@ -18,12 +17,6 @@ import top.niunaijun.blackboxa.databinding.ActivityOsmdroidBinding
 import top.niunaijun.blackboxa.util.inflate
 import top.niunaijun.blackboxa.util.toast
 
-
-/**
- *
- * @Author: BlackBoxing
- * @CreateDate: 2022/3/14
- */
 class FollowMyLocationOverlay : AppCompatActivity() {
     val TAG: String = "FollowMyLocationOverlay"
 
@@ -58,7 +51,6 @@ class FollowMyLocationOverlay : AppCompatActivity() {
         } else {
             GeoPoint(location.latitude, location.longitude)
         }
-
 
         val startMarker = Marker(binding.map)
         startMarker.position = startPoint

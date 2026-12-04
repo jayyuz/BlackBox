@@ -1,6 +1,5 @@
 package top.niunaijun.blackbox.utils;
 
-
 import java.lang.reflect.Constructor;
 import java.lang.reflect.Field;
 import java.lang.reflect.InvocationTargetException;
@@ -8,9 +7,6 @@ import java.lang.reflect.Member;
 import java.lang.reflect.Method;
 import java.lang.reflect.Modifier;
 
-/**
- * Created by qiaopu on 2018/4/26.
- */
 public class Reflector {
     public static final String LOG_TAG = "Reflector";
 
@@ -19,7 +15,6 @@ public class Reflector {
     protected Constructor mConstructor;
     protected Field mField;
     protected Method mMethod;
-
 
     public static Reflector on(String name) throws Exception {
         return on(name, true, Reflector.class.getClassLoader());

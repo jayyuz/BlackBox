@@ -6,7 +6,6 @@ import top.canyie.pine.Pine;
 
 /**
  * Interface definition for a callback that will be invoked before/after the method executes.
- * @author canyie
  * @see Pine#hook(Member, MethodHook)
  */
 public abstract class MethodHook {

@@ -1,7 +1,3 @@
-//
-// Created by canyie on 2020/3/11.
-//
-
 #ifndef PINE_MEMORY_H
 #define PINE_MEMORY_H
 

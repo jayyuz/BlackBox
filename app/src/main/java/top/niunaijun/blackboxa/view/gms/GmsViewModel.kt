@@ -9,8 +9,6 @@ import top.niunaijun.blackboxa.view.base.BaseViewModel
 /**
  *
  * @Description: gms viewModel
- * @Author: BlackBox
- * @CreateDate: 2022/3/2 21:11
  */
 class GmsViewModel(private val mRepo: GmsRepository) : BaseViewModel() {
 

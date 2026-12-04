@@ -1,7 +1,3 @@
-//
-// Created by canyie on 2020/3/19.
-//
-
 #ifndef PINE_TRAMPOLINE_INSTALLER_H
 #define PINE_TRAMPOLINE_INSTALLER_H
 
@@ -158,6 +154,5 @@ namespace pine {
         DISALLOW_COPY_AND_ASSIGN(TrampolineInstaller);
     };
 }
-
 
 #endif //PINE_TRAMPOLINE_INSTALLER_H

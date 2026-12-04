@@ -3,9 +3,6 @@ package top.canyie.pine.entry;
 import top.canyie.pine.Pine;
 import top.canyie.pine.utils.Three;
 
-/**
- * @author canyie
- */
 public final class Arm64Entry {
     private static final boolean[] EMPTY_BOOLEAN_ARRAY = new boolean[0];
     private static final long[] EMPTY_LONG_ARRAY = new long[0];

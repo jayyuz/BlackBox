@@ -1,7 +1,3 @@
-//
-// Created by canyie on 2020/3/25.
-//
-
 #ifndef PINE_JNI_HELPER_H
 #define PINE_JNI_HELPER_H
 

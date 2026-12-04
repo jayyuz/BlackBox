@@ -28,7 +28,6 @@ public class ContentProviderCompat {
         }
     }
 
-
     private static ContentProviderClient acquireContentProviderClient(Context context, Uri uri) {
         try {
             if (VERSION.SDK_INT >= Build.VERSION_CODES.JELLY_BEAN) {

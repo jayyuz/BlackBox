@@ -51,7 +51,6 @@ void *fake_dlopen(const char *libpath, int flags) {
     intptr_t shoff;
     Elf_Ehdr *elf = (Elf_Ehdr *) MAP_FAILED;
 
-
     maps = fopen("/proc/self/maps", "r");
     if (!maps) goto err_exit;
 
@@ -120,7 +119,6 @@ void *fake_dlopen(const char *libpath, int flags) {
     if (!ctx->dynstr || !ctx->dynsym) goto err_exit;
 
 #undef fatal
-
 
     return ctx;
 

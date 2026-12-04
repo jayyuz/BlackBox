@@ -1,7 +1,3 @@
-//
-// Created by canyie on 2020/3/15.
-//
-
 #include <unistd.h>
 #include <string>
 #include <dlfcn.h>

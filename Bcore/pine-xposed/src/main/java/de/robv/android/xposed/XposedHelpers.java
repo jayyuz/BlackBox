@@ -33,7 +33,6 @@ import dalvik.system.DexFile;
 import external.org.apache.commons.lang3.ClassUtils;
 import external.org.apache.commons.lang3.reflect.MemberUtils;
 
-
 /**
  * Helpers that simplify hooking and calling methods/constructors, getting and settings fields, ...
  */

@@ -12,14 +12,6 @@ import black.android.content.BRContentResolver;
 import top.niunaijun.blackbox.BlackBoxCore;
 import top.niunaijun.blackbox.app.BActivityThread;
 
-/**
- * Created by Milk on 3/31/21.
- * * ∧＿∧
- * (`･ω･∥
- * 丶　つ０
- * しーＪ
- * 此处无Bug
- */
 public class ContextCompat {
     public static final String TAG = "ContextCompat";
 

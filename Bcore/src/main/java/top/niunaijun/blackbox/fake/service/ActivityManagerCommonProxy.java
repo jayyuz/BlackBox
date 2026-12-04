@@ -23,14 +23,6 @@ import top.niunaijun.blackbox.utils.compat.StartActivityCompat;
 
 import static android.content.pm.PackageManager.GET_META_DATA;
 
-/**
- * Created by Milk on 4/21/21.
- * * ∧＿∧
- * (`･ω･∥
- * 丶　つ０
- * しーＪ
- * 此处无Bug
- */
 public class ActivityManagerCommonProxy {
     public static final String TAG = "CommonStub";
 
@@ -94,7 +86,6 @@ public class ActivityManagerCommonProxy {
                     return method.invoke(who, args);
                 }
             }
-
 
             intent.setExtrasClassLoader(who.getClass().getClassLoader());
             intent.setComponent(new ComponentName(resolveInfo.activityInfo.packageName, resolveInfo.activityInfo.name));

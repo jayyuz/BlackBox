@@ -19,9 +19,6 @@ import top.niunaijun.blackbox.entity.am.PendingResultData;
 import top.niunaijun.blackbox.proxy.ProxyBroadcastReceiver;
 import top.niunaijun.blackbox.utils.Slog;
 
-/**
- * Created by BlackBox on 2022/2/28.
- */
 public class BroadcastManager implements PackageMonitor {
     public static final String TAG = "BroadcastManager";
 

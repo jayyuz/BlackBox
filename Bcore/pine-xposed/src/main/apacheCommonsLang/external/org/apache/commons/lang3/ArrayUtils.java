@@ -138,9 +138,7 @@ public class ArrayUtils {
       super();
     }
 
-
     // NOTE: Cannot use {@code} to enclose text which includes {}, but <code></code> is OK
-
 
     // Basic methods handling multi-dimensional arrays
     //-----------------------------------------------------------------------

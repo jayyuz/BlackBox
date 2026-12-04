@@ -4,12 +4,6 @@ import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import kotlinx.coroutines.*
 
-/**
- *
- * @Description:
- * @Author: wukaicheng
- * @CreateDate: 2021/4/29 23:33
- */
 open class BaseViewModel : ViewModel() {
 
     fun launchOnUI(block: suspend CoroutineScope.() -> Unit) {
@@ -24,7 +18,6 @@ open class BaseViewModel : ViewModel() {
             }
         }
     }
-
 
     override fun onCleared() {
         super.onCleared()

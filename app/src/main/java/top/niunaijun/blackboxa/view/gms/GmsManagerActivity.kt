@@ -19,8 +19,6 @@ import top.niunaijun.blackboxa.view.base.LoadingActivity
 /**
  *
  * @Description: gms manager activity
- * @Author: BlackBox
- * @CreateDate: 2022/3/2 21:06
  */
 class GmsManagerActivity : LoadingActivity() {
 
@@ -123,7 +121,6 @@ class GmsManagerActivity : LoadingActivity() {
             }
         }
     }
-
 
     companion object{
         fun start(context: Context){

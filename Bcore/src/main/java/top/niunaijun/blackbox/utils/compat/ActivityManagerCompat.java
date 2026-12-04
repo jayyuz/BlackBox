@@ -85,7 +85,6 @@ public class ActivityManagerCompat {
 		return false;
 	}
 
-
     public static void setActivityOrientation(Activity activity, int orientation) {
         try {
             activity.setRequestedOrientation(orientation);

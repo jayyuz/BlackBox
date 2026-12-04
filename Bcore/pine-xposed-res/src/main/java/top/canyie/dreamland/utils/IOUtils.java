@@ -13,9 +13,6 @@ import java.io.InputStream;
 import java.io.InputStreamReader;
 import java.io.Reader;
 
-/**
- * Created by canyie on 2019/11/24.
- */
 public final class IOUtils {
     private static final String TAG = "IOUtils";
     private IOUtils() {}

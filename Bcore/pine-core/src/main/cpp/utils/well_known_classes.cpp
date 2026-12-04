@@ -1,7 +1,3 @@
-//
-// Created by canyie on 2020/4/1.
-//
-
 #include "well_known_classes.h"
 #include "../android.h"
 

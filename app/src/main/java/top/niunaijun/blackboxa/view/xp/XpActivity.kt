@@ -22,13 +22,10 @@ import top.niunaijun.blackboxa.view.list.ListActivity
 /**
  *
  * @Description: xposed模块管理界面
- * @Author: wukaicheng
- * @CreateDate: 2021/5/2 20:25
  */
 class XpActivity : LoadingActivity() {
 
     private val viewBinding: ActivityXpBinding by inflate()
-
 
     private lateinit var viewModel: XpViewModel
 
@@ -45,7 +42,6 @@ class XpActivity : LoadingActivity() {
         initRecyclerView()
         initFab()
     }
-
 
     private fun observeLiveData() {
 
@@ -94,7 +90,6 @@ class XpActivity : LoadingActivity() {
 
     }
 
-
     override fun onStart() {
         super.onStart()
         observeLiveData()
@@ -108,7 +103,6 @@ class XpActivity : LoadingActivity() {
         viewModel.resultLiveData.removeObservers(this)
     }
 
-
     private fun unInstallModule(packageName: String) {
         MaterialDialog(this).show {
             title(R.string.uninstall_module)
@@ -121,12 +115,10 @@ class XpActivity : LoadingActivity() {
         }
     }
 
-
     private fun installModule(source: String) {
         showLoading()
         viewModel.installModule(source)
     }
-
 
     private val apkPathResult = registerForActivityResult(ActivityResultContracts.StartActivityForResult()) {
         if (it.resultCode == RESULT_OK) {
@@ -139,8 +131,6 @@ class XpActivity : LoadingActivity() {
 
         }
     }
-
-
 
     companion object {
         fun start(context: Context) {

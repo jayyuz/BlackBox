@@ -1,7 +1,3 @@
-//
-// Created by canyie on 2020/3/19.
-//
-
 #ifndef PINE_ARM32_H
 #define PINE_ARM32_H
 
@@ -22,6 +18,5 @@ namespace pine {
         static bool IsPCRelatedInst(uint32_t inst);
     };
 }
-
 
 #endif //PINE_ARM32_H

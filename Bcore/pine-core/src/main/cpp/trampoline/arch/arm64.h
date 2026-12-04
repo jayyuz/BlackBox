@@ -1,7 +1,3 @@
-//
-// Created by canyie on 2020/4/7.
-//
-
 #ifndef PINE_ARM64_H
 #define PINE_ARM64_H
 

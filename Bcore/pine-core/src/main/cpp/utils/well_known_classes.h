@@ -1,7 +1,3 @@
-//
-// Created by canyie on 2020/4/1.
-//
-
 #ifndef PINE_WELL_KNOWN_CLASSES_H
 #define PINE_WELL_KNOWN_CLASSES_H
 

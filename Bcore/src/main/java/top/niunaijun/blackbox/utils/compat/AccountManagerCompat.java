@@ -39,5 +39,4 @@ public class AccountManagerCompat {
      */
     public static final String KEY_LAST_AUTHENTICATED_TIME = "lastAuthenticatedTime";
 
-
 }
