@@ -123,6 +123,15 @@ namespace pine {
                 case kQ:
                     return Is64Bit() ? 496 : 288;
                 default:
+                    if (version > kT) {
+                        // Android 14+ (API 34+). ArtMethod/PtrSizedFields layout has not
+                        // changed since T, and InitMembersFromRuntime() verifies this offset
+                        // against the real JavaVM pointer: if it is wrong it falls back to
+                        // Memory::FindOffset(), so a stale guess here is recoverable rather
+                        // than fatal. Aborting - as the original table did - made every
+                        // Xposed module crash its guest process on API 34+.
+                        return Is64Bit() ? 496 : 288;
+                    }
                     FATAL("Unexpected android version %d", version);
             }
         }

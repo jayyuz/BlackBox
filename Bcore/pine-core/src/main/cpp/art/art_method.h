@@ -249,6 +249,10 @@ namespace pine::art {
                 case Android::kL :
                     return 56;
                 default:
+                    if (Android::version > Android::kT) {
+                        // API 34+. Same ArtMethod layout as T; see OffsetOfJavaVm().
+                        return 4;
+                    }
                     // Android Kitkat doesn't use this function.
                     FATAL("Unexpected android version %d", Android::version);
             }
@@ -277,6 +281,10 @@ namespace pine::art {
                 case Android::kL :
                     return 32;
                 default:
+                    if (Android::version > Android::kT) {
+                        // API 34+. PtrSizedFields layout unchanged since T.
+                        return 16;
+                    }
                     // Android Kitkat doesn't use this function.
                     FATAL("Unexpected android version %d", Android::version);
             }
@@ -305,6 +313,10 @@ namespace pine::art {
                 case Android::kL :
                     return 40;
                 default:
+                    if (Android::version > Android::kT) {
+                        // API 34+. PtrSizedFields layout unchanged since T.
+                        return 24;
+                    }
                     // Android Kitkat doesn't use this function.
                     FATAL("Unexpected android version %d", Android::version);
             }
