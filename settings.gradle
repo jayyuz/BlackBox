@@ -18,6 +18,7 @@ dependencyResolutionManagement {
 
 include ':Bcore'
 include ':app'
+include ':xagent'
 include ':Bcore:black-fake'
 include ':Bcore:black-hook'
 include ':Bcore:pine-xposed'

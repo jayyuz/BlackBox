@@ -1,0 +1,56 @@
+# XAgent 配置
+#
+# 文件位置（对 guest 而言是 /storage/emulated/0/xagent/config.txt）：
+#   /sdcard/Android/data/<hostPkg>/files/blackbox/storage/emulated/0/xagent/config.txt
+#
+# 推送：
+#   adb push config.txt /sdcard/Android/data/top.niunaijun.blackboxa64/files/blackbox/storage/emulated/0/xagent/config.txt
+
+# 总开关。
+# 默认 false 是有意的：本模块会 hook setText / socket / Gson 这类极热的方法，
+# 误装到所有 guest 上会把每个应用都拖慢。必须显式写包名才生效。
+enabled=true
+
+# 目标包名，逗号分隔。留空且 enabled=true 时作用于所有 guest（不推荐）。
+packages=com.tencent.hunyuan.app.chat
+
+# 控制通道端口（guest 进程内监听 127.0.0.1）。
+# 对应 adb forward tcp:18777 tcp:18777
+port=18777
+
+# 是否启动控制通道。关掉就只剩日志输出。
+channel=true
+
+# 是否在启动时枚举 native 方法（B2 发现的第一步）。
+# 纯 native 通信的应用靠这一步找到收发接口。
+enumerate_native=true
+
+# 是否给 native 方法直接挂锚点。
+#
+# 默认 false，强烈建议保持 false。
+# 实测（元宝 / Android 14）：Pine hook native 方法会 ScopedSuspendVM，
+# anchor 线程永久挂起，日志停在 "anchoring 13 method(s)" 之后就没有下文了。
+# 元宝里还发现了 com.bytedance.shadowhook.ShadowHook —— 一个专业 inline hook
+# 框架，两个框架在同一进程抢同一段代码必然出问题。
+#
+# 正确做法：用 `wrappers` 指令找 native 方法的 Java 包装层，或直接用
+# `anchor` 指定一个普通 Java 方法。参数/返回值一样能看到，且没有死锁风险。
+anchor_native=false
+
+# 是否启用 L1 协议层观测（OkHttp / WebSocket / Gson）。
+# 这一层有语义，能开就开。
+l1=true
+
+# 是否在每条事件里附带调用栈。
+# 抓栈要分配整个数组，开销不小，但这是定位 B1（业务层入口）的唯一手段。
+stack_trace=true
+
+# 抓栈的最大帧数。
+stack_depth=32
+
+# 单次会话保留的事件条数上限。
+max_events=500
+
+# URL 过滤（子串匹配），逗号分隔。留空表示全部。
+# 真实应用一次启动有几十上百个请求，填上特征串能把噪声压到最低。
+url_filters=

@@ -1,0 +1,43 @@
+apply plugin: 'com.android.application'
+
+android {
+    namespace 'top.niunaijun.xagent'
+    compileSdk rootProject.ext.compileSdkVersion
+    buildToolsVersion rootProject.ext.buildToolsVersion
+
+    defaultConfig {
+        applicationId "top.niunaijun.xagent"
+        minSdkVersion 21
+        // Loaded into a guest process, never launched as an app.
+        targetSdkVersion 28
+        versionCode 1
+        versionName "1.0"
+    }
+
+    buildTypes {
+        debug {
+            minifyEnabled false
+        }
+        release {
+            minifyEnabled false
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    lint {
+        checkReleaseBuilds false
+        abortOnError false
+        warningsAsErrors false
+    }
+}
+
+dependencies {
+    // Provided by the container at runtime (PineXposed injects de.robv.android.xposed.*).
+    // MUST stay compileOnly: PineXposed.checkModule() refuses any module that ships
+    // its own copy of XposedBridge.
+    compileOnly project(':Bcore:pine-xposed')
+}
